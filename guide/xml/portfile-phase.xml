@@ -1593,7 +1593,7 @@ patchfiles-delete   destdir-variable-fix.diff</programlisting>
           <itemizedlist>
             <listitem>
               <para><literal>patch.pre_args</literal>, defaults to:
-              <literal>-p0</literal></para>
+              <literal>-t -N -p0</literal></para>
             </listitem>
 
             <listitem>
@@ -1604,7 +1604,7 @@ patchfiles-delete   destdir-variable-fix.diff</programlisting>
             <listitem>
               <para>Examples:</para>
 
-              <programlisting>patch.pre_args      -p1
+              <programlisting>patch.pre_args-replace      -p0 -p1
 patch.post_args     ???</programlisting>
             </listitem>
           </itemizedlist>
